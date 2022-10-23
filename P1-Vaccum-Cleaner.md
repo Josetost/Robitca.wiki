@@ -18,9 +18,7 @@ Para conseguir este objetivo cree una maquina de estados la cual pasaba por los 
 * **Espirar**: Este es un estado especial al cual solo se accede cuando han pasado 60 segundos y el funcionamiento es hacer una espirar hasta que se choca con un muro que entonces pasa al estado de retroceder y vuelve el bucle.
 
 
-
-https://user-images.githubusercontent.com/73531592/197405809-f146c361-c7ab-4fdf-8fbb-7164e0a565eb.mp4
-
+https://user-images.githubusercontent.com/73531592/197405869-2f4b3330-1478-44b6-8113-1d65700673a1.mp4
 
 
 
