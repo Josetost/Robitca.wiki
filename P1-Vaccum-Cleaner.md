@@ -19,7 +19,7 @@ Para conseguir este objetivo cree una maquina de estados la cual pasaba por los 
 
 Video de mustra de la ejecucion del algoritmo.
 
-https://youtu.be/qs9TUyPugac
+[Vaccum Cleaner](https://youtu.be/qs9TUyPugac)
 
 Como el código es pseudoaleatorio en cada ejecución se consiguen resultados distintos, aquí hay otra ejecucion pero esta vez de 7 minutos.
 
