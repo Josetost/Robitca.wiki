@@ -17,9 +17,8 @@ Para conseguir este objetivo cree una maquina de estados la cual pasaba por los 
 
 * **Espirar**: Este es un estado especial al cual solo se accede cuando han pasado 60 segundos y el funcionamiento es hacer una espirar hasta que se choca con un muro que entonces pasa al estado de retroceder y vuelve el bucle.
 
-Video de mustra de la ejecucion del algoritmo.
 
-[Vaccum Cleaner](https://youtu.be/qs9TUyPugac)
+[Video de mustra de la ejecucion del algoritmo.](https://youtu.be/qs9TUyPugac)
 
 Como el código es pseudoaleatorio en cada ejecución se consiguen resultados distintos, aquí hay otra ejecucion pero esta vez de 7 minutos.
 
