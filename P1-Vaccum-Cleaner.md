@@ -17,13 +17,11 @@ Para conseguir este objetivo cree una maquina de estados la cual pasaba por los 
 
 * **Espirar**: Este es un estado especial al cual solo se accede cuando han pasado 60 segundos y el funcionamiento es hacer una espirar hasta que se choca con un muro que entonces pasa al estado de retroceder y vuelve el bucle.
 
+Video de mustra de la ejecucion del algoritmo.
 
-https://user-images.githubusercontent.com/73531592/197405869-2f4b3330-1478-44b6-8113-1d65700673a1.mp4
+https://youtu.be/qs9TUyPugac
 
-
-
-Deje el programa corriendo unos 7 minutos y esto fue lo que obtuve:
+Como el código es pseudoaleatorio en cada ejecución se consiguen resultados distintos, aquí hay otra ejecucion pero esta vez de 7 minutos.
 
 ![Captura de pantalla de 2022-06-16 01-05-26](https://user-images.githubusercontent.com/73531592/197405531-4b3617f1-b5d4-4ee9-922a-f49b7f38fd4a.png)
-
  
