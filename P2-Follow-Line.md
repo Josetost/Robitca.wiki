@@ -11,3 +11,7 @@ El siguiente paso fue crear un simple controlador P, el cual seguia la linea a d
 Con esto ya teniamos los giros completados pero a una velocidad constante muy pequeña por lo cual hice que si la velocidad angular era menor que X aumentara la velocidad.
 
 Por ultimo sólo quedaba grabar la prueba y lo hizo en 6 minutos.
+
+
+https://user-images.githubusercontent.com/73531592/199475704-77551faa-f104-4756-a9ec-347f2a619273.mp4
+
