@@ -13,5 +13,5 @@ Con esto ya teniamos los giros completados pero a una velocidad constante muy pe
 Por ultimo sólo quedaba grabar la prueba y lo hizo en 6 minutos.
 
 
-[Video de mustra de la ejecucion del algoritmo.](https://user-images.githubusercontent.com/73531592/199475704-77551faa-f104-4756-a9ec-347f2a619273.mp4) 
+[Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/199475704-77551faa-f104-4756-a9ec-347f2a619273.mp4) 
 
