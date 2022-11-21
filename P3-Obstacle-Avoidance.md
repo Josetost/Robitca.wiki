@@ -20,6 +20,6 @@ Y, por último, la fuerza resultante simplemente era la resta de la atractiva me
 
 Con esto ya teníamos todas las fuerzas necesarias para realizar la práctica, pero aun faltaba que el robot fuera hacia el punto. Para ello simplemente use una velocidad lineal y la función atan para que el coche se alineara con el vector resultante.
 
-https://user-images.githubusercontent.com/73531592/203023455-be6cd0fe-bb56-4e02-bf1a-ade56a0a2443.mp4
+[Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/203023455-be6cd0fe-bb56-4e02-bf1a-ade56a0a2443.mp4) 
 
 
