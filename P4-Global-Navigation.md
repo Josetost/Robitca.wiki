@@ -1,4 +1,4 @@
-#Navegación Global: GPP
+# Navegación Global: GPP
 El objetivo de esta práctica es navegar a través de una navegación global y el uso de un gradiente y obtener la ruta mas corta.
 
  
