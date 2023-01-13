@@ -32,15 +32,10 @@ Una vez que esta medición este completada simplemente nos falta enderezar el co
 [Video orientado:](https://user-images.githubusercontent.com/73531592/212390419-ff29aba4-0c29-49e3-9933-28744d9ddfef.mp4)
 
 
-[Video desorientado:](https://user-images.githubusercontent.com/73531592/212390726-dfb51742-cac9-44e7-872f-51edc16cee93.mp4)
+[Video desorientado:](https://user-images.githubusercontent.com/73531592/212391237-6474890e-2076-4408-b63d-2c50424d120e.mov)
 
 
 
-
-https://user-images.githubusercontent.com/73531592/212390820-2462c593-54e1-440d-9fb9-093b7f729de3.mp4
-
-
-https://user-images.githubusercontent.com/73531592/212391237-6474890e-2076-4408-b63d-2c50424d120e.mov
 
 
 
