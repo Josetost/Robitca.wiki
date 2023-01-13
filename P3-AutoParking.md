@@ -29,7 +29,7 @@ Una vez que esta medición este completada simplemente nos falta enderezar el co
 
 # Demostración.
 
-[Video orientado:](https://user-images.githubusercontent.com/73531592/212390419-ff29aba4-0c29-49e3-9933-28744d9ddfef.mp4)
+[Video orientado:](https://user-images.githubusercontent.com/73531592/212391382-246438c0-464c-4dcf-95f7-f62de63a75f3.mov)
 
 
 [Video desorientado:](https://user-images.githubusercontent.com/73531592/212391237-6474890e-2076-4408-b63d-2c50424d120e.mov)
