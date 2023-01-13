@@ -37,6 +37,9 @@ Una vez que esta medición este completada simplemente nos falta enderezar el co
 
 
 
+https://user-images.githubusercontent.com/73531592/212390820-2462c593-54e1-440d-9fb9-093b7f729de3.mp4
+
+
 
 
 
