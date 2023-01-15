@@ -24,4 +24,7 @@ Este proceso de ver que pixel tiene menor coste dentro del radio del robot se re
 
 
 
+https://user-images.githubusercontent.com/73531592/212540369-28673872-9318-4908-a206-239613ff1cc1.mp4
+
+
 
