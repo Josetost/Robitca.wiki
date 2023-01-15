@@ -1,24 +1,24 @@
 # NAVEGACIÓN LOCAL CON VFF
 
-Para esta práctica teníamos que conseguir que un coche F1 fuera a todos los puntos repartidos por el circuito a través de los vectores de fuera.
+## Objetivo
+El objetivo de esta practica es que un choche de F1 mediante el algoritmo de VFF vaya recorriendo todos los puntos que hay repartidos a traves de todo el circuito sin salirse de la pista y sin chocarse con ningun obstaculo.
 
- 
+## Resolucion
+Para resolver el ejercicio necesitamos hacer uso de VFF y para ello necesitamos los tres vectores de fuerza necesarios, atractivo, repulsivo y resultante.
 
-Necesitamos tres vectores de fuerza; atractivo, repulsivo y la resultante.
+### Fuerza atractiva
+Para calcular la fuerza atractiva simplemente necesitamos obtener las coordenadas de nuestro primer punto, una vez obtenidas es necesario normalizar esta fuerza para que no sea excesivamente grande y se interponga a las demas lo que puede llegar a ocasionar que nuestro coche no esquive los obstaculos y se estrelle.
 
-Para calcular la fuerza atractiva simplemente necesitamos obtener las coordenadas de nuestro primer punto y normalizarla para que no sea excesivamente grande y pueda esquivar obstáculos cuando sea el caso.
-
- 
-
+### Fuerza Repulsiva
 La fuerza repulsiva se calcula obteniendo todas las medidas del láser, haciendo la media y luego normalizarla al igual que la anterior para que el número tenga sentido.
 
- 
+### Fuerza Resultante
+La fuerza resultante simplemente es calcular la resta de la atractiva menos la repulsiva.
 
-Y, por último, la fuerza resultante simplemente era la resta de la atractiva menos la repulsiva.
+### Seguir las fuerzas
+Para seguir las fuerzas que acabamos de calcular se hace uso de la funcion atan2, que nos da una velocidad que usaremos como angular que alinear el coche con el vector resultante y una fuerza lineal constante.
 
- 
-
-Con esto ya teníamos todas las fuerzas necesarias para realizar la práctica, pero aun faltaba que el robot fuera hacia el punto. Para ello simplemente use una velocidad lineal y la función atan para que el coche se alineara con el vector resultante.
+## Resultado
 
 [Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/203023455-be6cd0fe-bb56-4e02-bf1a-ade56a0a2443.mp4) 
 
