@@ -20,11 +20,5 @@ Una vez obtenido el pixel con menor coste dentro de nuestro radio, necesitamos q
 Este proceso de ver que pixel tiene menor coste dentro del radio del robot se repite indefinidamente hasta que el coche este dentro de otro radio muy cercano al punto de destino, punto en el cual la navegacion parara y habremos llegado a nuestro destino.
 
 
-
-
-
-Para la navegación lo que hacemos es explorar en un radio X del robot el punto con menor coste, una vez obtenido este punto el robot se dirigirá hacia este con el uso de la función atan, que nos ayuda para calcular la orientación de nuestro robot, y una velocidad constante. Este proceso se repite indefinidamente hasta que nuestro robot este dentro de un rango cercano a nuestro destino.
-
-
 [Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/208153838-0bee13f4-2b5b-40dc-aa7d-bd0ec6dfebef.mp4)
 
