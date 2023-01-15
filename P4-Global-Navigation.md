@@ -20,11 +20,8 @@ Una vez obtenido el pixel con menor coste dentro de nuestro radio, necesitamos q
 Este proceso de ver que pixel tiene menor coste dentro del radio del robot se repite indefinidamente hasta que el coche este dentro de otro radio muy cercano al punto de destino, punto en el cual la navegacion parara y habremos llegado a nuestro destino.
 
 
-[Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/212540338-d34e98a1-6a96-4f4c-8ab6-44d2cebd1a2f.mp4)
+[Video de muestra de la ejecucion.](https://user-images.githubusercontent.com/73531592/212540421-9c1ae897-93e0-4b60-805b-754adb8e472a.mov)
 
-
-
-https://user-images.githubusercontent.com/73531592/212540369-28673872-9318-4908-a206-239613ff1cc1.mp4
 
 
 
