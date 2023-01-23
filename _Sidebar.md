@@ -7,4 +7,5 @@
 
 # **Robotica de Servicios**
 
+* ### [P2 Drone Rescue](https://github.com/Josetost/Robitca/wiki/P2-DroneRescue)
 * ### [P3 AutoParking](https://github.com/Josetost/Robitca/wiki/P3-AutoParking)
