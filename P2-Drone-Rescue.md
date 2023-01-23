@@ -21,9 +21,13 @@ Mientras el robot esta navegando por el area del naufragio esta constantemente b
 
 ## Resultado
 
-https://user-images.githubusercontent.com/73531592/214131794-bc679416-b322-42fa-a298-10921fa789ac.mp4
+https://user-images.githubusercontent.com/73531592/214133059-780b7ac0-d101-4411-8da4-b031f64ef247.mov
 
-https://user-images.githubusercontent.com/73531592/214132085-ff4a47e0-54c6-42f9-96d7-773e97c7ca1b.mp4
+
+https://user-images.githubusercontent.com/73531592/214133078-5c7450d3-825d-4871-a767-265b2458eb9f.mov
+
+
+
 
 
 
