@@ -89,18 +89,12 @@ Con esto ya podemos movernos hacia todas las direcciones.
 
 ## Resultado
 
+[Grabación de pantalla desde 28-06-23 20:00:32.webm](https://github.com/Josetost/Robitca/assets/73531592/ed33a214-3122-4dec-b12a-5ac16474af0d)
 
+## Problemas conocidos.
+Como para calcular el movimiento del robot se usa cuantos pixeles se ha movido, necesitamos una regresión lineal muy exacta para que no haya ningun problema. En mi caso en ciertas partes del mapa el robot necesita avanzar un poco más de lo que puede por lo que lleva a colisionar con el obstaculo, independientemente de que este este engordado. Este problema se solucionaria consiguiendo una posicion más exacta del robot, con una regresion lineal más exacta, o incluso con varias para distintas zonas de la casa. Por falta de tiempo no he podido añadir esta mejora y dejo el video para comprobar que se choca en ciertas zonas a veces, pero moviendo minimamente el mapa este continua con su trayecto.
 
-
-
-
-https://user-images.githubusercontent.com/73531592/214133059-780b7ac0-d101-4411-8da4-b031f64ef247.mov
-
-
-https://user-images.githubusercontent.com/73531592/214133078-5c7450d3-825d-4871-a767-265b2458eb9f.mov
-
-
-
+[Grabación de pantalla desde 28-06-23 20:50:13.webm](https://github.com/Josetost/Robitca/assets/73531592/1ff0986a-9afa-436c-9c44-8db7ef348cfa)
 
 
 
